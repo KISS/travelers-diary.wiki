@@ -1,1 +1,1 @@
-# Traveler's Dairy
+Traveler's Diary
