@@ -1,4 +1,4 @@
-Slack
-Gmail
-Skype
-Biweekly meetings
+* Slack
+* Gmail
+* Skype
+* Biweekly meetings
