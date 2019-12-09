@@ -1,1 +1,1 @@
-[User Stories](https://drive.google.com/drive/u/1/folders/1YWXI24A97zxBkio9rFXAQqcZZiGI1Kfu)
+[User Stories](https://docs.google.com/spreadsheets/d/1I1QzfbQvM4KkCmyv4J4XU1W2x3VMHQrA/edit#gid=1816584800)
