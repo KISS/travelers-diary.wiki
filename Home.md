@@ -33,3 +33,12 @@ Traveling is an essential hobby for every human on earth. A good travel experien
 # User Stories
 [User Stories](https://docs.google.com/spreadsheets/d/1I1QzfbQvM4KkCmyv4J4XU1W2x3VMHQrA/edit#gid=1816584800)
 
+# Communication
+
+*  Slack
+*  Gmail
+*  Skype
+*  Biweekly meetings
+
+
+
