@@ -1,3 +1,6 @@
+# Traveler's Dairy 2019 Capstone Project
+PACE UNIVERSITY GRADUATE PROGRAM - NEW YORK CITY
+SEIDENBERG SCHOOL OF COMPUTER SCIENCE AND INFORMATION SYSTEMS
 Welcome to the travelers-diary wiki!
 
 Traveler's Diary is an Android application that: 
@@ -26,4 +29,7 @@ Traveling is an essential hobby for every human on earth. A good travel experien
 # Deliverables CS691
 * [Deliverable-1](https://docs.google.com/presentation/d/1U-T2eKuRfWuh-_DJvdrAtfTFTNe0n2Vk1Y858oIimCs/edit#slide=id.p2)
 * [Deliverable-2](https://docs.google.com/presentation/d/1Bt8l8irp16L9SCNwucpqL8LSsdAgMYV1Jd8GsYxoKHA/edit#slide=id.p1)
+
+# User Stories
+[User Stories](https://docs.google.com/spreadsheets/d/1I1QzfbQvM4KkCmyv4J4XU1W2x3VMHQrA/edit#gid=1816584800)
 
