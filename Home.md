@@ -32,6 +32,7 @@ Traveling is an essential hobby for every human on earth. A good travel experien
 # Deliverables CS691
 * [Deliverable-1](https://docs.google.com/presentation/d/1U-T2eKuRfWuh-_DJvdrAtfTFTNe0n2Vk1Y858oIimCs/edit#slide=id.p2)
 * [Deliverable-2](https://docs.google.com/presentation/d/1Bt8l8irp16L9SCNwucpqL8LSsdAgMYV1Jd8GsYxoKHA/edit#slide=id.p1)
+* [Deliverable-3](https://docs.google.com/document/d/1iKEqP0b3a9bNHJKljOWTrAiIjHNwQPEY/edit)
 * [Deliverable-4](https://docs.google.com/presentation/d/1FydNGQBJjN7MWqtOS1Uk5rPXejNSIhb_nrD7srLgBCE/edit#slide=id.p1)
 
 # User Stories
