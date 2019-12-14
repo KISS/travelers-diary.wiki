@@ -1,1 +1,0 @@
-[User Stories](https://docs.google.com/spreadsheets/d/1I1QzfbQvM4KkCmyv4J4XU1W2x3VMHQrA/edit#gid=1816584800)
