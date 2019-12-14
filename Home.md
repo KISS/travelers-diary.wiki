@@ -9,7 +9,7 @@ This is an app built by traveler's for traveler's!
 
 MVP arriving Dec 2019.
 
-# # TEAM MEMBERS
+ # TEAM MEMBERS
 *  Nilesh Sisodiya : ns63833n@pace.edu
 *  Richa Kharbanda : rk51097n@pace.edu
 *  Luisa Morales : lm08988n@pace.edu
