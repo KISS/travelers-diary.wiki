@@ -1,1 +1,0 @@
-[Acceptance Criteria](https://docs.google.com/spreadsheets/d/11ONfVexP-gbyhtqAttRYFWaaIw8-i0bi/edit#gid=1162401832)
