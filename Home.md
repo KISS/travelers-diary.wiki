@@ -24,10 +24,10 @@ MVP arriving Dec 2019.
 Traveling is an essential hobby for every human on earth. A good travel experience has the potential to turn any individual into a successful storyteller. Acknowledging the importance of travel, this paper illustrates the functionality of our mobile application, "Traveler’s Dairy". Traveler’s Dairy is an Android application that enables travelers to quickly document and track their travel experiences and seamlessly share these experiences with other travelers. The main aim of the application is to increase travel worldwide, initially focusing on the U.S.A, by showcasing travel experiences users may not have been exposed to otherwise.
 
 # Architecture and Design 
-[Research Paper](https://docs.google.com/document/d/1iKEqP0b3a9bNHJKljOWTrAiIjHNwQPEY/edit)
+* [Research Paper](https://docs.google.com/document/d/1iKEqP0b3a9bNHJKljOWTrAiIjHNwQPEY/edit)
 
 # Acceptance Criteria
-[Acceptance Criteria](https://docs.google.com/spreadsheets/d/1IKnD56hpKKYmnS2fZn1i7I8d3wK3zPAE/edit#gid=1816584800)
+* [Acceptance Criteria](https://docs.google.com/spreadsheets/d/1IKnD56hpKKYmnS2fZn1i7I8d3wK3zPAE/edit#gid=1816584800)
 
 # Deliverables CS691
 * [Deliverable-1](https://docs.google.com/presentation/d/1U-T2eKuRfWuh-_DJvdrAtfTFTNe0n2Vk1Y858oIimCs/edit#slide=id.p2)
@@ -42,7 +42,7 @@ Traveling is an essential hobby for every human on earth. A good travel experien
 * [User Interface](https://drive.google.com/open?id=1HsY-le478iiDgIXh_4OIortt9yupCIoV)
 
 # User Stories
-[User Stories](https://docs.google.com/spreadsheets/d/1I1QzfbQvM4KkCmyv4J4XU1W2x3VMHQrA/edit#gid=1816584800)
+* [User Stories](https://docs.google.com/spreadsheets/d/1I1QzfbQvM4KkCmyv4J4XU1W2x3VMHQrA/edit#gid=1816584800)
 
 # Communication
 
