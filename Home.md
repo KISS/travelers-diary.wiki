@@ -1,9 +1,9 @@
-# Traveler's Dairy 2019 Capstone Project
+# Travel Diaries 2019 Capstone Project
 PACE UNIVERSITY GRADUATE PROGRAM - NEW YORK CITY
 SEIDENBERG SCHOOL OF COMPUTER SCIENCE AND INFORMATION SYSTEMS
 Welcome to the travelers-diary wiki!
 
-Traveler's Diary is an Android application that: 
+Travel Diaries is an Android application that: 
 - allows travelers to revisit past trips with ease, by providing a central location for them to track their adventures, stories, memories, and discoveries.
 - enables travelers to prepare for their trips in advance and share their itinerary with others. 
 - facilitates travelers to meet up with each other during their trip or share tips for upcoming trips.
@@ -21,7 +21,7 @@ MVP arriving Dec 2019.
 *  Yuxue Zhang : yz16132n@pace.edu
 
 # APP DESCRIPTION
-Traveling is an essential hobby for every human on earth. A good travel experience has the potential to turn any individual into a successful storyteller. Acknowledging the importance of travel, this paper illustrates the functionality of our mobile application, "Traveler’s Dairy". Traveler’s Dairy is an Android application that enables travelers to quickly document and track their travel experiences and seamlessly share these experiences with other travelers. The main aim of the application is to increase travel worldwide, initially focusing on the U.S.A, by showcasing travel experiences users may not have been exposed to otherwise.
+Traveling is an essential hobby for every human on earth. A good travel experience has the potential to turn any individual into a successful storyteller. Acknowledging the importance of travel, this paper illustrates the functionality of our mobile application, "Travel Diaries". It is an Android application that enables travelers to quickly document and track their travel experiences and seamlessly share these experiences with other travelers. The main aim of the application is to increase travel worldwide, initially focusing on the U.S.A, by showcasing travel experiences users may not have been exposed to otherwise.
 
 # Architecture and Design 
 * [Research Paper](https://docs.google.com/document/d/1iKEqP0b3a9bNHJKljOWTrAiIjHNwQPEY/edit)
