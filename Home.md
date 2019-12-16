@@ -27,7 +27,7 @@ Traveling is an essential hobby for every human on earth. A good travel experien
 * [Research Paper](https://docs.google.com/document/d/1iKEqP0b3a9bNHJKljOWTrAiIjHNwQPEY/edit)
 
 # Acceptance Criteria
-* [Acceptance Criteria](https://docs.google.com/spreadsheets/d/1IKnD56hpKKYmnS2fZn1i7I8d3wK3zPAE/edit#gid=1816584800)
+* [Acceptance Criteria](https://docs.google.com/spreadsheets/d/1iJ3fuzZUL2bma2hHw35WcJtS1AWj8HCb/edit#gid=1713591872)
 
 # Deliverables CS691
 * [Deliverable-1](https://docs.google.com/presentation/d/1U-T2eKuRfWuh-_DJvdrAtfTFTNe0n2Vk1Y858oIimCs/edit#slide=id.p2)
