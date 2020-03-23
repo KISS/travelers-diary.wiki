@@ -1,1 +1,1 @@
-Travel Diaries
+Traveler's Diary
