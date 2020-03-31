@@ -21,7 +21,7 @@ MVP arriving Dec 2019.
 *  Yuxue Zhang : yz16132n@pace.edu
 
 # TEAM PHOTOS
-![Luisa](https://drive.google.com/drive/u/1/folders/1ftQ88dzMGilPE5rwTr3yGWafOFrMKJPO)
+![](https://drive.google.com/file/d/1VCWnG3sApLyqEdqx5Q40KcGiDpfk020O/view?usp=sharing)
 
 
 
