@@ -22,6 +22,7 @@ MVP arriving Dec 2019.
 
 # TEAM PHOTOS
 ![](https://drive.google.com/open?id=1s3zYsHAIlrlNXBVIM--BBamFPPereYPU)
+![](https://photos.app.goo.gl/TtBztosgPCMdUCALA)
 
 
 
