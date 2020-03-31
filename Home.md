@@ -20,6 +20,9 @@ MVP arriving Dec 2019.
 *  Mengyuan Tang : mt36058n@pace.edu
 *  Yuxue Zhang : yz16132n@pace.edu
 
+# TEAM PHOTOS
+![Luisa](https://drive.google.com/drive/u/1/folders/1ftQ88dzMGilPE5rwTr3yGWafOFrMKJPO)
+
 
 
 # APP DESCRIPTION
