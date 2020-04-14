@@ -43,9 +43,9 @@ Traveling is an essential hobby for every human on earth. A good travel experien
 * [Deliverable-4](https://docs.google.com/presentation/d/1FydNGQBJjN7MWqtOS1Uk5rPXejNSIhb_nrD7srLgBCE/edit#slide=id.p1)
 
 # Deliverables CS692
-[Deliverable-1](https://docs.google.com/presentation/d/11lgXA_wLT8AhUiUuC6_bs0YIKwc1Cdx_029PaaoP20w/edit#slide=id.p1)
-[Deliverable-2](https://docs.google.com/presentation/d/1mQW02GRrLG4upvW3cbFko2fyMr_GlykK-GdOXlAL0-E/edit#slide=id.p1)
-[Deliverable-3](https://docs.google.com/presentation/d/1_shUtgGG3-uNE_CYaXnXU3BjoTLw4Tm5wS69ujf81jc/edit#slide=id.p1)
+* [Deliverable-1](https://docs.google.com/presentation/d/11lgXA_wLT8AhUiUuC6_bs0YIKwc1Cdx_029PaaoP20w/edit#slide=id.p1)
+* [Deliverable-2](https://docs.google.com/presentation/d/1mQW02GRrLG4upvW3cbFko2fyMr_GlykK-GdOXlAL0-E/edit#slide=id.p1)
+* [Deliverable-3](https://docs.google.com/presentation/d/1_shUtgGG3-uNE_CYaXnXU3BjoTLw4Tm5wS69ujf81jc/edit#slide=id.p1)
 
 # Demo
 * [Demo Video](https://drive.google.com/open?id=1Gh-qXe2r3shCWIJkbNSnCslrhs2GpSDn)
