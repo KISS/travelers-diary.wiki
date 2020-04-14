@@ -33,10 +33,10 @@ Traveling is an essential hobby for every human on earth. A good travel experien
 * [Acceptance Criteria](https://docs.google.com/spreadsheets/d/1iJ3fuzZUL2bma2hHw35WcJtS1AWj8HCb/edit#gid=1713591872)
 
 # Deliverables CS691
-* [Deliverable-1](https://docs.google.com/presentation/d/1U-T2eKuRfWuh-_DJvdrAtfTFTNe0n2Vk1Y858oIimCs/edit#slide=id.p2)
-* [Deliverable-2](https://docs.google.com/presentation/d/1Bt8l8irp16L9SCNwucpqL8LSsdAgMYV1Jd8GsYxoKHA/edit#slide=id.p1)
-* [Deliverable-3](https://docs.google.com/document/d/1iKEqP0b3a9bNHJKljOWTrAiIjHNwQPEY/edit)
-* [Deliverable-4](https://docs.google.com/presentation/d/1FydNGQBJjN7MWqtOS1Uk5rPXejNSIhb_nrD7srLgBCE/edit#slide=id.p1)
+* [Deliverable-1](https://github.com/KISS/travelers-diary/files/4477069/CS.691.-.Deliverable.1.pptx)
+* [Deliverable-2](https://github.com/KISS/travelers-diary/files/4477080/CS.691.-.Deliverable.2.pptx)
+* [Deliverable-3](https://github.com/KISS/travelers-diary/files/4477082/Travelers.Diary.-.Technical.Paper.docx)
+* [Deliverable-4](https://github.com/KISS/travelers-diary/files/4477085/CS.691.-.Deliverable.4.pptx)
 
 # Deliverables CS692
 * [Deliverable-1](https://github.com/KISS/travelers-diary/files/4477001/CS.692.-.Sprint.1.Presentation.pptx)
