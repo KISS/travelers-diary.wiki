@@ -13,12 +13,12 @@ This is an app built by traveler's for traveler's!
 MVP arriving Dec 2019.
 
  # TEAM MEMBERS
-*  Nilesh Sisodiya : ns63833n@pace.edu
-*  Richa Kharbanda : rk51097n@pace.edu
-*  Luisa Morales : lm08988n@pace.edu
-*  Kesav Kumar Damarla: kd44642n@pace.edu
-*  Mengyuan Tang : mt36058n@pace.edu
-*  Yuxue Zhang : yz16132n@pace.edu
+*  Nilesh Sisodiya : ns63833n[at]pace.edu
+*  Richa Kharbanda : rk51097n[at]pace.edu
+*  Luisa Morales : lm08988n[at]pace.edu
+*  Kesav Kumar Damarla: kd44642n[at]pace.edu
+*  Mengyuan Tang : mt36058n[at]pace.edu
+*  Yuxue Zhang : yz16132n[at]pace.edu
 
 # TEAM PHOTO
 ![](https://user-images.githubusercontent.com/45214028/79259143-33d56180-7e5a-11ea-9b00-73a3999b0430.jpg)
