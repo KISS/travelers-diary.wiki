@@ -13,15 +13,16 @@ This is an app built by traveler's for traveler's!
 MVP arriving Dec 2019.
 
  # TEAM MEMBERS
-*  Nilesh Sisodiya : ns63833n[at]pace.edu
-*  Richa Kharbanda : rk51097n[at]pace.edu
-*  Luisa Morales : lm08988n[at]pace.edu
-*  Kesav Kumar Damarla: kd44642n[at]pace.edu
-*  Mengyuan Tang : mt36058n[at]pace.edu
-*  Yuxue Zhang : yz16132n[at]pace.edu
+*  Nilesh Sisodiya : ns63833n[at] pace.edu
+*  Richa Kharbanda : rk51097n[at] pace.edu
+*  Luisa Morales : lm08988n[at] pace.edu
+*  Kesav Kumar Damarla: kd44642n[at] pace.edu
+*  Mengyuan Tang : mt36058n[at] pace.edu
+*  Yuxue Zhang : yz16132n[at] pace.edu
 
 # TEAM PHOTO
 ![](https://user-images.githubusercontent.com/45214028/79259143-33d56180-7e5a-11ea-9b00-73a3999b0430.jpg)
+* Note:Yuxue Zhang's picture not uploaded for privacy
 
 # APP DESCRIPTION
 Traveling is an essential hobby for every human on earth. A good travel experience has the potential to turn any individual into a successful storyteller. Acknowledging the importance of travel, this paper illustrates the functionality of our mobile application, "Traveler's Diary". It is an Android application that enables travelers to quickly document and track their travel experiences and seamlessly share these experiences with other travelers. The main aim of the application is to increase travel worldwide, initially focusing on the U.S.A, by showcasing travel experiences users may not have been exposed to otherwise.
