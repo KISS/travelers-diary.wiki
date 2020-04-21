@@ -43,6 +43,16 @@ Traveling is an essential hobby for every human on earth. A good travel experien
 * [Deliverable-2](https://github.com/KISS/travelers-diary/files/4477005/CS.692.-.Sprint.2.Presentation.pptx)
 * [Deliverable-3](https://github.com/KISS/travelers-diary/files/4477008/CS.692.-.Sprint.3.Presentation.pptx)
 
+# Burn down Charts
+* [CS691 Sprint1](https://user-images.githubusercontent.com/45214028/79889925-b1eeb680-83cc-11ea-9e24-0a23befa7b27.PNG)
+* [CS691 Sprint2](https://user-images.githubusercontent.com/45214028/79890172-1c9ff200-83cd-11ea-92ae-12ab417bfeec.PNG)
+* [CS691 Sprint3](https://user-images.githubusercontent.com/45214028/79890483-8fa96880-83cd-11ea-816f-35fa2e238eac.PNG)
+* [CS691 Sprint4](https://user-images.githubusercontent.com/45214028/79890560-a8b21980-83cd-11ea-87e6-c630006250e6.PNG)
+* [CS691 Sprint5](https://user-images.githubusercontent.com/45214028/79890607-be274380-83cd-11ea-90f7-23cab03b50d2.PNG)
+* [CS692 Sprint1](https://user-images.githubusercontent.com/45214028/79891039-62a98580-83ce-11ea-8046-854c3ffe8413.PNG)
+* [CS692 Sprint2](https://user-images.githubusercontent.com/45214028/79891131-91276080-83ce-11ea-99b9-45926a41cbed.PNG)
+* [CS692 Sprint3](https://user-images.githubusercontent.com/45214028/79891195-a603f400-83ce-11ea-8e58-e270a27865f1.PNG)
+
 # Demo
 * [Demo Video](https://drive.google.com/open?id=1Gh-qXe2r3shCWIJkbNSnCslrhs2GpSDn)
 
