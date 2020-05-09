@@ -54,6 +54,17 @@ Traveling is an essential hobby for every human on earth. A good travel experien
 * [CS692 Sprint2](https://user-images.githubusercontent.com/45214028/79891131-91276080-83ce-11ea-99b9-45926a41cbed.PNG)
 * [CS692 Sprint3](https://user-images.githubusercontent.com/45214028/79891195-a603f400-83ce-11ea-8e58-e270a27865f1.PNG)
 
+# MVP Features
+* Account creation and authentication.
+* Personal User Profile which supports editing of profile and trip details.
+* Non-personal (other) User Profile which supports  initialization of a private chat conversation.
+* Travel Map(USA Map) where states a user has traveled to are highlighted and they can view trips they’ve been on and trips other users have posted, that are associated with the selected region.
+* Adding a Trip supports setting trip as private or public.
+* Editing a Trip supports deleting a trip and changing private/public status.
+* Travel Feed to display the users trips. 
+* Private 1-to-1 Chat allows to communicate with the other users.
+* Searching for a User or Trip.
+
 # Demo
 * [Demo Video](https://drive.google.com/open?id=1Gh-qXe2r3shCWIJkbNSnCslrhs2GpSDn)
 
@@ -62,6 +73,26 @@ Traveling is an essential hobby for every human on earth. A good travel experien
 
 # User Stories
 * [User Stories](https://docs.google.com/spreadsheets/d/1I1QzfbQvM4KkCmyv4J4XU1W2x3VMHQrA/edit#gid=1816584800)
+
+# User Manual
+* [Installation Manual.pdf](https://github.com/KISS/travelers-diary/files/4604683/Installation.Manual.pdf)
+
+# Technical Paper
+* [Technical Paper.pdf](https://github.com/KISS/travelers-diary/files/4604713/Technical.Paper.pdf)
+
+# Technologies Used - Workflow
+* JIRA
+* Slack, Skype 
+* Android Studio
+* Google drive
+* GitHub 
+ 
+# Technologies Used - Application development
+* Android SDK Level 28
+* Firebase
+* ML Kit SDK 
+* AWS Elasticsearch:
+* Anychart
 
 # Communication
 
