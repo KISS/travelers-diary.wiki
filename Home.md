@@ -5,9 +5,10 @@ Welcome to the Traveler's Diary wiki!
 
 Traveler's Diary is an Android application that: 
 - allows travelers to revisit past trips with ease, by providing a central location for them to track their adventures, stories, memories, and discoveries.
-- enables travelers to prepare for their trips in advance and share their itinerary with others. 
+- enables travelers to quickly document and track their travel experiences, and seamlessly share these experiences with other travelers.
 - facilitates travelers to meet up with each other during their trip or share tips for upcoming trips.
-
+- enables travelers to prepare for their trips in advance and share their itinerary with others. 
+ 
 This is an app built by traveler's for traveler's! 
 
  # TEAM MEMBERS
