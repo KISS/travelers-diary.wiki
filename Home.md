@@ -10,8 +10,6 @@ Traveler's Diary is an Android application that:
 
 This is an app built by traveler's for traveler's! 
 
-MVP arriving Dec 2019.
-
  # TEAM MEMBERS
 *  Nilesh Sisodiya : ns63833n[at] pace.edu
 *  Richa Kharbanda : rk51097n[at] pace.edu
@@ -26,6 +24,17 @@ MVP arriving Dec 2019.
 
 # APP DESCRIPTION
 Traveling is an essential hobby for every human on earth. A good travel experience has the potential to turn any individual into a successful storyteller. Acknowledging the importance of travel, this paper illustrates the functionality of our mobile application, "Traveler's Diary". It is an Android application that enables travelers to quickly document and track their travel experiences and seamlessly share these experiences with other travelers. The main aim of the application is to increase travel worldwide, initially focusing on the U.S.A, by showcasing travel experiences users may not have been exposed to otherwise.
+
+# MVP Features
+* Account creation and authentication.
+* Personal User Profile which supports editing of profile and trip details.
+* Non-personal (other) User Profile which supports  initialization of a private chat conversation.
+* Travel Map(USA Map) where states a user has traveled to are highlighted and they can view trips they’ve been on and trips other users have posted, that are associated with the selected region.
+* Adding a Trip supports setting trip as private or public.
+* Editing a Trip supports deleting a trip and changing private/public status.
+* Travel Feed to display the users trips. 
+* Private 1-to-1 Chat allows to communicate with the other users.
+* Searching for a User or Trip.
 
 # Architecture and Design 
 * [Research Paper](https://docs.google.com/document/d/1iKEqP0b3a9bNHJKljOWTrAiIjHNwQPEY/edit)
@@ -54,17 +63,6 @@ Traveling is an essential hobby for every human on earth. A good travel experien
 * [CS692 Sprint2](https://user-images.githubusercontent.com/45214028/79891131-91276080-83ce-11ea-99b9-45926a41cbed.PNG)
 * [CS692 Sprint3](https://user-images.githubusercontent.com/45214028/79891195-a603f400-83ce-11ea-8e58-e270a27865f1.PNG)
 
-# MVP Features
-* Account creation and authentication.
-* Personal User Profile which supports editing of profile and trip details.
-* Non-personal (other) User Profile which supports  initialization of a private chat conversation.
-* Travel Map(USA Map) where states a user has traveled to are highlighted and they can view trips they’ve been on and trips other users have posted, that are associated with the selected region.
-* Adding a Trip supports setting trip as private or public.
-* Editing a Trip supports deleting a trip and changing private/public status.
-* Travel Feed to display the users trips. 
-* Private 1-to-1 Chat allows to communicate with the other users.
-* Searching for a User or Trip.
-
 # Demo
 * [Demo Video](https://drive.google.com/open?id=1Gh-qXe2r3shCWIJkbNSnCslrhs2GpSDn)
 
@@ -76,9 +74,11 @@ Traveling is an essential hobby for every human on earth. A good travel experien
 
 # User Manual
 * [Installation Manual.pdf](https://github.com/KISS/travelers-diary/files/4604683/Installation.Manual.pdf)
+* [User Manual_TravelersDiary.docx](https://github.com/KISS/travelers-diary/files/4610692/User.Manual_TravelersDiary.docx)
 
 # Technical Paper
-* [Technical Paper.pdf](https://github.com/KISS/travelers-diary/files/4604713/Technical.Paper.pdf)
+* [Technical Paper.pdf](https://github.com/KISS/travelers-diary/files/4610606/Technical.Paper.pdf)
+
 
 # Technologies Used - Workflow
 * JIRA
