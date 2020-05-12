@@ -65,13 +65,13 @@ Traveling is an essential hobby for every human on earth. A good travel experien
 * [CS692 Sprint3](https://user-images.githubusercontent.com/45214028/79891195-a603f400-83ce-11ea-8e58-e270a27865f1.PNG)
 
 # Demo
-* [Demo Video](https://drive.google.com/open?id=1Gh-qXe2r3shCWIJkbNSnCslrhs2GpSDn)
+* [demo.zip](https://github.com/KISS/travelers-diary/files/4617020/demo.zip)
 
 # UI
-* [User Interface](https://drive.google.com/open?id=1HsY-le478iiDgIXh_4OIortt9yupCIoV)
+* [User Interface](https://user-images.githubusercontent.com/45214028/81721401-cebb5e80-944d-11ea-9631-52d41f37d0f9.png)
 
 # User Stories
-* [User Stories](https://docs.google.com/spreadsheets/d/1I1QzfbQvM4KkCmyv4J4XU1W2x3VMHQrA/edit#gid=1816584800)
+* [User_stories.xlsx](https://github.com/KISS/travelers-diary/files/4617105/User_stories.xlsx)
 
 # User Manual
 * [Installation Manual.pdf](https://github.com/KISS/travelers-diary/files/4604683/Installation.Manual.pdf)
