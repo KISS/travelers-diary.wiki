@@ -37,9 +37,6 @@ Traveling is an essential hobby for every human on earth. A good travel experien
 * Private 1-to-1 Chat allows to communicate with the other users.
 * Searching for a User or Trip.
 
-# Architecture and Design 
-* [Research Paper](https://docs.google.com/document/d/1iKEqP0b3a9bNHJKljOWTrAiIjHNwQPEY/edit)
-
 # Acceptance Criteria
 * [Acceptance Criteria](https://docs.google.com/spreadsheets/d/1iJ3fuzZUL2bma2hHw35WcJtS1AWj8HCb/edit#gid=1713591872)
 
@@ -79,6 +76,7 @@ Traveling is an essential hobby for every human on earth. A good travel experien
 
 # Technical Paper
 * [Technical Paper.pdf](https://github.com/KISS/travelers-diary/files/4610606/Technical.Paper.pdf)
+* [Research Paper](https://docs.google.com/document/d/1iKEqP0b3a9bNHJKljOWTrAiIjHNwQPEY/edit)
 
 
 # Technologies Used - Workflow
