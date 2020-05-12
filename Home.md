@@ -1,5 +1,5 @@
 # PACE UNIVERSITY GRADUATE PROGRAM - NEW YORK CITY SEIDENBERG SCHOOL OF COMPUTER SCIENCE AND INFORMATION SYSTEMS
-**** Welcome to the Traveler's Diary wiki!****
+### Welcome to the Traveler's Diary wiki!
 
 Traveler's Diary is an Android application that: 
 - allows travelers to revisit past trips with ease, by providing a central location for them to track their adventures, stories, memories, and discoveries.
