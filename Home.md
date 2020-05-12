@@ -59,6 +59,7 @@ Traveling is an essential hobby for every human on earth. A good travel experien
 * [CS692 Sprint1](https://user-images.githubusercontent.com/45214028/79891039-62a98580-83ce-11ea-8046-854c3ffe8413.PNG)
 * [CS692 Sprint2](https://user-images.githubusercontent.com/45214028/79891131-91276080-83ce-11ea-99b9-45926a41cbed.PNG)
 * [CS692 Sprint3](https://user-images.githubusercontent.com/45214028/79891195-a603f400-83ce-11ea-8e58-e270a27865f1.PNG)
+* [CS692 Sprint4](https://user-images.githubusercontent.com/45214028/81736495-abe87480-9464-11ea-84bd-195451a807ce.png)
 
 # Demo
 * [demo.zip](https://github.com/KISS/travelers-diary/files/4617020/demo.zip)
