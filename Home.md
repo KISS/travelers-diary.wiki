@@ -67,6 +67,7 @@ Traveling is an essential hobby for every human on earth. A good travel experien
 
 # UI
 * [User Interface](https://user-images.githubusercontent.com/45214028/81721401-cebb5e80-944d-11ea-9631-52d41f37d0f9.png)
+* [Design Screenshots.zip](https://github.com/KISS/travelers-diary/files/4617620/Design.Screenshots.zip)
 
 # User Stories
 * [User_stories.xlsx](https://github.com/KISS/travelers-diary/files/4617105/User_stories.xlsx)
