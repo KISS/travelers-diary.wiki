@@ -38,7 +38,8 @@ Traveling is an essential hobby for every human on earth. A good travel experien
 * Searching for a User or Trip.
 
 # Acceptance Criteria
-* [Acceptance Criteria](https://docs.google.com/spreadsheets/d/1iJ3fuzZUL2bma2hHw35WcJtS1AWj8HCb/edit#gid=1713591872)
+* [Acceptance Criteria.xlsx](https://github.com/KISS/travelers-diary/files/4617584/Acceptance.Criteria.xlsx)
+
 
 # Deliverables CS691
 * [Deliverable-1](https://github.com/KISS/travelers-diary/files/4477069/CS.691.-.Deliverable.1.pptx)
