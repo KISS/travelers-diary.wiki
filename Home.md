@@ -74,7 +74,7 @@ Traveling is an essential hobby for every human on earth. A good travel experien
 
 # User Manual
 * [Installation Manual.pdf](https://github.com/KISS/travelers-diary/files/4604683/Installation.Manual.pdf)
-* [User Manual_TravelersDiary.docx](https://github.com/KISS/travelers-diary/files/4610692/User.Manual_TravelersDiary.docx)
+* [User Manual_TravelersDiary.pdf](https://github.com/KISS/travelers-diary/files/4618732/User.Manual_TravelersDiary.pdf)
 
 # Technical Paper
 * [Technical Paper.pdf](https://github.com/KISS/travelers-diary/files/4610606/Technical.Paper.pdf)
