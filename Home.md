@@ -78,8 +78,6 @@ Traveling is an essential hobby for every human on earth. A good travel experien
 
 # Technical Paper
 * [Technical Paper.pdf](https://github.com/KISS/travelers-diary/files/4610606/Technical.Paper.pdf)
-* [Research Paper](https://docs.google.com/document/d/1iKEqP0b3a9bNHJKljOWTrAiIjHNwQPEY/edit)
-
 
 # Technologies Used - Workflow
 * JIRA
