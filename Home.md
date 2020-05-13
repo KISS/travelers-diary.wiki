@@ -52,6 +52,8 @@ Traveling is an essential hobby for every human on earth. A good travel experien
 * [Deliverable-1](https://github.com/KISS/travelers-diary/files/4477001/CS.692.-.Sprint.1.Presentation.pptx)
 * [Deliverable-2](https://github.com/KISS/travelers-diary/files/4477005/CS.692.-.Sprint.2.Presentation.pptx)
 * [Deliverable-3](https://github.com/KISS/travelers-diary/files/4477008/CS.692.-.Sprint.3.Presentation.pptx)
+* [Deliverable-4](https://github.com/KISS/travelers-diary/files/4624121/CS.692.-.Sprint.4.Presentation.pptx)
+
 
 # Burndown Charts - CS691
 * [CS691 Sprint1](https://user-images.githubusercontent.com/45214028/79889925-b1eeb680-83cc-11ea-9e24-0a23befa7b27.PNG)
