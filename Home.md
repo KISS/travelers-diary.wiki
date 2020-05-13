@@ -42,31 +42,31 @@ Traveling is an essential hobby for every human on earth. A good travel experien
 # Technical Paper
 * [Technical Paper (pdf)](https://github.com/KISS/travelers-diary/files/4610606/Technical.Paper.pdf)
 
-# Deliverables 
-CS691
+# Deliverables - CS691
 * [Deliverable-1](https://github.com/KISS/travelers-diary/files/4477069/CS.691.-.Deliverable.1.pptx)
 * [Deliverable-2](https://github.com/KISS/travelers-diary/files/4477080/CS.691.-.Deliverable.2.pptx)
 * [Deliverable-3](https://github.com/KISS/travelers-diary/files/4477082/Travelers.Diary.-.Technical.Paper.docx)
 * [Deliverable-4](https://github.com/KISS/travelers-diary/files/4477085/CS.691.-.Deliverable.4.pptx)
-CS692
+
+# Deliverables - CS692
 * [Deliverable-1](https://github.com/KISS/travelers-diary/files/4477001/CS.692.-.Sprint.1.Presentation.pptx)
 * [Deliverable-2](https://github.com/KISS/travelers-diary/files/4477005/CS.692.-.Sprint.2.Presentation.pptx)
 * [Deliverable-3](https://github.com/KISS/travelers-diary/files/4477008/CS.692.-.Sprint.3.Presentation.pptx)
 
-# Burn down Charts
-CS691
+# Burndown Charts - CS691
 * [CS691 Sprint1](https://user-images.githubusercontent.com/45214028/79889925-b1eeb680-83cc-11ea-9e24-0a23befa7b27.PNG)
 * [CS691 Sprint2](https://user-images.githubusercontent.com/45214028/79890172-1c9ff200-83cd-11ea-92ae-12ab417bfeec.PNG)
 * [CS691 Sprint3](https://user-images.githubusercontent.com/45214028/79890483-8fa96880-83cd-11ea-816f-35fa2e238eac.PNG)
 * [CS691 Sprint4](https://user-images.githubusercontent.com/45214028/79890560-a8b21980-83cd-11ea-87e6-c630006250e6.PNG)
 * [CS691 Sprint5](https://user-images.githubusercontent.com/45214028/79890607-be274380-83cd-11ea-90f7-23cab03b50d2.PNG)
-CS692
+
+# Burndown Charts - CS692
 * [CS692 Sprint1](https://user-images.githubusercontent.com/45214028/79891039-62a98580-83ce-11ea-8046-854c3ffe8413.PNG)
 * [CS692 Sprint2](https://user-images.githubusercontent.com/45214028/79891131-91276080-83ce-11ea-99b9-45926a41cbed.PNG)
 * [CS692 Sprint3](https://user-images.githubusercontent.com/45214028/79891195-a603f400-83ce-11ea-8e58-e270a27865f1.PNG)
 * [CS692 Sprint4](https://user-images.githubusercontent.com/45214028/81736495-abe87480-9464-11ea-84bd-195451a807ce.png)
 
-# Demo
+# Demos
 * [CS691_demo (zip file)](https://github.com/KISS/travelers-diary/files/4617020/demo.zip)
 * [CS692_demo (zip file)](https://github.com/KISS/travelers-diary/files/4617769/TravelersDiaryDemo.zip)
 
