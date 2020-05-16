@@ -9,7 +9,7 @@ Traveler's Diary is an Android application that:
  
 This is an app built by traveler's for traveler's! 
 
- # TEAM MEMBERS
+# TEAM MEMBERS
 *  Nilesh Sisodiya : ns63833n [at] pace.edu
 *  Richa Kharbanda : rk51097n [at] pace.edu
 *  Luisa Morales : lm08988n [at] pace.edu
@@ -71,7 +71,7 @@ Traveling is an essential hobby for every human on earth. A good travel experien
 # Demos
 * [CS691_demo (zip file)](https://github.com/KISS/travelers-diary/files/4617020/demo.zip)
 * [CS692_demo (zip file)](https://github.com/KISS/travelers-diary/files/4617769/TravelersDiaryDemo.zip)
-* [TravelersDiary Final Presentation](https://github.com/KISS/travelers-diary/files/4638677/TravelersDiaryFinalPresentation.zip)
+* [Traveler's Diary Final Presentation (zip file)](https://github.com/KISS/travelers-diary/files/4638677/TravelersDiaryFinalPresentation.zip)
 
 
 # Acceptance Criteria
