@@ -76,7 +76,7 @@ Traveling is an essential hobby for every human on earth. A good travel experien
 * [Final Presentation Video](https://github.com/KISS/travelers-diary/files/4638677/TravelersDiaryFinalPresentation.zip)
 
 # Acceptance Criteria
-* [Acceptance Criteria.xlsx](https://github.com/KISS/travelers-diary/files/4617584/Acceptance.Criteria.xlsx)
+* [Acceptance Criteria](https://github.com/KISS/travelers-diary/files/4617584/Acceptance.Criteria.xlsx)
 
 # User Interface Designs
 * [CS691 app design](https://user-images.githubusercontent.com/45214028/81721401-cebb5e80-944d-11ea-9631-52d41f37d0f9.png)
