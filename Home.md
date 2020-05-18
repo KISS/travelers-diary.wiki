@@ -36,11 +36,11 @@ Traveling is an essential hobby for every human on earth. A good travel experien
 * Search: supports searching for a user or trip.
 
 # Manuals
-* [Installation Manual (pdf)](https://github.com/KISS/travelers-diary/files/4604683/Installation.Manual.pdf)
-* [User Manual (pdf)](https://github.com/KISS/travelers-diary/files/4618732/User.Manual_TravelersDiary.pdf)
+* [Installation Manual](https://github.com/KISS/travelers-diary/files/4604683/Installation.Manual.pdf)
+* [User Manual](https://github.com/KISS/travelers-diary/files/4618732/User.Manual_TravelersDiary.pdf)
 
 # Technical Paper
-* [Technical Paper (pdf)](https://github.com/KISS/travelers-diary/files/4610606/Technical.Paper.pdf)
+* [Technical Paper](https://github.com/KISS/travelers-diary/files/4610606/Technical.Paper.pdf)
 
 # Deliverables - CS691
 * [Deliverable-1](https://github.com/KISS/travelers-diary/files/4477069/CS.691.-.Deliverable.1.pptx)
@@ -69,17 +69,18 @@ Traveling is an essential hobby for every human on earth. A good travel experien
 * [CS692 Sprint4](https://user-images.githubusercontent.com/45214028/81736495-abe87480-9464-11ea-84bd-195451a807ce.png)
 
 # Demos
-* [CS691_demo (zip file)](https://github.com/KISS/travelers-diary/files/4617020/demo.zip)
-* [CS692_demo (zip file)](https://github.com/KISS/travelers-diary/files/4617769/TravelersDiaryDemo.zip)
-* [Traveler's Diary Final Presentation (zip file)](https://github.com/KISS/travelers-diary/files/4638677/TravelersDiaryFinalPresentation.zip)
+* [CS691_demo](https://github.com/KISS/travelers-diary/files/4617020/demo.zip)
+* [CS692_demo](https://github.com/KISS/travelers-diary/files/4617769/TravelersDiaryDemo.zip)
 
+# Final Presentation Video
+* [Final Presentation Video](https://github.com/KISS/travelers-diary/files/4638677/TravelersDiaryFinalPresentation.zip)
 
 # Acceptance Criteria
 * [Acceptance Criteria.xlsx](https://github.com/KISS/travelers-diary/files/4617584/Acceptance.Criteria.xlsx)
 
 # User Interface Designs
 * [CS691 app design](https://user-images.githubusercontent.com/45214028/81721401-cebb5e80-944d-11ea-9631-52d41f37d0f9.png)
-* [CS692 app design (zip file)](https://github.com/KISS/travelers-diary/files/4617620/Design.Screenshots.zip)
+* [CS692 app design](https://github.com/KISS/travelers-diary/files/4617620/Design.Screenshots.zip)
 
 # User Stories
 * [User_stories.xlsx](https://github.com/KISS/travelers-diary/files/4617105/User_stories.xlsx)
